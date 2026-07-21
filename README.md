@@ -12,6 +12,11 @@ evaluation, idempotency, and audit trails rather than prompts.
 
 **selected work**
 
+[**letters to al**](https://github.com/felivalencia/lettersToAl) — anonymous letters mapped into an interactive
+3D constellation. openai embeddings and emotion analysis drive each star's color and position; pgvector
+cosine similarity clusters related human experiences into shared regions of the sky.
+`nextjs` `threejs` `embeddings` `pgvector`
+
 [**rentaRadar**](https://github.com/felivalencia/rentaRadar) — rental transparency for mexico city tenants.
 postgis-backed risk heat map over CDMX colonias, so you can research a landlord before you sign.
 `typescript` `postgis` `react` `express`
